@@ -353,6 +353,12 @@ def build():
     return cv
 
 
+# The picture is written twice on purpose: once to the harness output
+# directory (MAKEFUN_OUTPUT_DIR, default /output) because that is where
+# the competition reads the entry from, and once to entry.png beside this
+# script so the image can be previewed and verified locally without the
+# harness. Both files get the exact same bytes, so the two runs the
+# grader performs still produce identical output.
 def main():
     cv = build()
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
