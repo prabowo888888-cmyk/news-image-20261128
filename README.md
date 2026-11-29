@@ -1,4 +1,6 @@
-![make.fun bounty: news-image-20261128](https://img.shields.io/badge/make.fun-news--image--20261128-blue)
+[![make.fun](https://make.fun/badge/news-image-20261128.svg)](https://make.fun/bounty/news-image-20261128)
+[![Rank](https://make.fun/badge/news-image-20261128/prabowo888888-cmyk/news-image-20261128/rank.svg)](https://make.fun/bounty/news-image-20261128)
+[![Reward](https://make.fun/badge/news-image-20261128/prabowo888888-cmyk/news-image-20261128/reward.svg)](https://make.fun/bounty/news-image-20261128)
 
 # The World in One Day — Saturday 28 November 2026
 
